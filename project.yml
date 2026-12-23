@@ -45,6 +45,6 @@
           </ul>
 
           <h3><a href='docker architecture.jpg' target='_blank'>Here is the Docker Architecture</a>
-          </h3>
+          <img src='docker architecture.jpg' alt='Docker Architecture' width= '400' height='400'></h3>sam
           </body>
           </html>
